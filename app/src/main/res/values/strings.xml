@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Data Warga</string>
+
+    <string-array name="marital_status_array">
+        <item>Pilih Status</item>
+        <item>Menikah</item>
+        <item>Belum Menikah</item>
+        <item>Cerai</item>
+    </string-array>
+</resources>
